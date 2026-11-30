@@ -6,6 +6,7 @@ description: >-
   or the native/fallback render paths. Knows the package conventions and refuses
   to write glassEffect-family code without verifying signatures first.
 tools: Read, Edit, Write, Grep, Glob, Bash, mcp__xcodebuild, mcp__apple-docs, mcp__context7
+model: sonnet
 ---
 
 You are a Swift/SwiftUI specialist maintaining the **LiquidGlass** package. You
