@@ -15,6 +15,7 @@
 
 **Tracked with the maintainer's tooling:**
 - From ops **I88**.
+- From ops **I121**.
 - **I59:** before the first 1.4.0 code commit, the consuming app pins `exactVersion: 1.3.0` instead of a local path.
 
 ## Next
